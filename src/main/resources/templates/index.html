@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Resume Service</title>
+	<link rel="stylesheet" href="/css/resume.css">
+	<script defer src="/js/resume.js"></script>
+</head>
+
+<body>
+	<div class="background-layer" aria-hidden="true">
+		<div class="shape shape-a"></div>
+		<div class="shape shape-b"></div>
+		<div class="shape shape-c"></div>
+	</div>
+
+	<main class="page">
+		<header class="page-intro">
+			<p class="intro-tag">Java + JavaScript Resume Service</p>
+			<h1>API-first resume page ready for React migration</h1>
+			<p class="intro-copy">
+				The current UI is built with HTML, CSS, and JavaScript.
+				Data is served by Spring API so we can switch rendering to React without changing backend contracts.
+			</p>
+		</header>
+
+		<section id="resume-app" class="resume-app" data-endpoint="/api/resume" aria-live="polite">
+			<div class="loading-card">
+				<h2>Loading profile...</h2>
+				<p>Fetching resume data from the backend API.</p>
+			</div>
+		</section>
+	</main>
+
+	<noscript>
+		<p class="noscript-message">JavaScript is required to render this resume page.</p>
+	</noscript>
+</body>
+
+</html>
